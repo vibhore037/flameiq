@@ -1,0 +1,2 @@
+# Windows only — COM automation of Excel + the Uniformance/PHD add-in.
+pywin32>=306

@@ -1,0 +1,47 @@
+# ===== Proprietary / sensitive data — NEVER commit =====
+# Historian workbooks contain HPCL refinery process data
+*.xlsm
+*.xlsx
+4F837420
+51F6D950*
+# generic large/exported data
+*.csv
+outputs/
+
+# ===== Trained models / parsed caches (large, regenerable) =====
+**/.cache/
+models/
+*.pkl
+*.joblib
+
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# virtual environments
+env/
+.venv/
+venv/
+ENV/
+
+# ===== Node / frontend =====
+node_modules/
+dist/
+.vite/
+*.log
+
+# ===== Refresher runtime artifacts =====
+data_refresher/refresh.log
+
+# ===== Claude Code / tool config =====
+.claude/
+
+# ===== OS / editor =====
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp

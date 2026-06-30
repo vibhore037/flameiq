@@ -1,0 +1,32 @@
+[package]
+name = "honeywell_excel_refresher"
+version = "1.0.0"
+edition = "2021"
+description = "Refreshes a Honeywell Uniformance-linked Excel workbook on a fixed interval"
+authors = ["opzen.ai"]
+
+# Final binary name the installer ships and the operator double-clicks.
+[[bin]]
+name = "UniformanceRefresher"
+path = "src/main.rs"
+
+[dependencies]
+# Windows COM automation of Excel (late-bound IDispatch).
+windows = { version = "0.58", features = [
+    "Win32_Foundation",
+    "Win32_System_Com",
+    "Win32_System_Ole",
+    "Win32_System_Variant",
+    "Win32_System_Threading",
+    "Win32_Globalization",
+] }
+
+[build-dependencies]
+# Embeds assets/logo.ico as the .exe icon + version metadata (Windows only).
+winres = "0.1"
+
+[profile.release]
+opt-level = "z"     # small binary
+lto = true
+strip = true
+panic = "abort"

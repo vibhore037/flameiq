@@ -1,0 +1,9 @@
+; Uniformance Excel Refresher — configuration
+; The installer writes the real config.ini next to UniformanceRefresher.exe.
+; Copy this to "config.ini" if you want to run the exe without the installer.
+
+; Full path to the Uniformance-linked workbook (.xlsm or .xlsx).
+excel_path = C:\Data\Frac prototype.xlsm
+
+; How often to re-query Uniformance and recalc, in whole minutes.
+interval_minutes = 10
